@@ -1,3 +1,4 @@
+import EnquiryPopup from "@/components/enquiry/EnquiryPopup";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import type { Metadata } from "next";
@@ -134,6 +135,7 @@ export default function RootLayout({
         {children}
 
         <Footer />
+        <EnquiryPopup />
       </body>
     </html>
   );
